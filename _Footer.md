@@ -1,0 +1,1 @@
+tested on Windows 11 with dBase 12
